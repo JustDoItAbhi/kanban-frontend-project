@@ -1,0 +1,197 @@
+*{
+    box-sizing: border-box;
+}
+body{
+   padding: 0;
+    margin: 0;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; needed for vertical centering */
+}
+
+.toolbox-cont{
+    background-image: url('https://images.pexels.com/photos/311039/pexels-photo-311039.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* or any height you want */
+    width: 100%;
+    position: relative;
+}
+.text{
+    text-align: center;
+    color: rgb(51, 70, 79);
+}
+.toolbox-priority-cont{
+    height: 5rem;
+    width: 18rem;
+    background-color: rgba(58, 58, 145, 0);
+    display: flex;
+    flex-flow: row;
+   padding: auto;
+   margin: auto;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.action-btn-cont{
+ height: 5rem;
+    width: 18rem;
+    background-color: rgba(141, 141, 173, 0);
+    display: flex;
+   flex-flow: row;
+   padding: auto;
+   margin: auto;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.fa-plus:hover{
+background-color: aliceblue;
+}
+.fa-x:hover{
+background-color: aliceblue;
+}
+
+.lightpink-color{
+    margin: 10px;
+    background-color: rgb(161, 173, 173);
+    height: 2rem;
+        width: 4rem;
+            border-radius: 20%;
+}
+.lightpink-color:hover{
+     background-color: rgba(58, 58, 145, 0.55);
+      transition: .2s ease-in;
+}
+.lightgreen-color{
+        margin: 10px;
+    background-color: rgb(223, 186, 144);
+    height: 2rem;
+        width: 4rem;
+        border-radius: 20%;
+         transition: .2s ease-in;
+}
+.lightgreen-color:hover{
+     background-color: rgba(58, 58, 145, 0.55);
+}
+.lightblue-color{
+        margin: 10px;
+    background-color: rgb(94, 100, 100);
+    height: 2rem;
+        width: 4rem;
+        border-radius: 20%;
+         transition: .2s ease-in;
+}
+.lightblue-color:hover{
+     background-color: rgba(58, 58, 145, 0.55);
+      transition: .2s ease-in;
+}
+.black-color{
+        margin: 10px;
+    background-color: rgb(121, 109, 118);
+       height: 2rem;
+        width: 4rem;
+        border-radius: 20%;
+         transition: .2s ease-in;
+}
+.black-color:hover{
+     background-color: rgba(58, 58, 145, 0.303);
+     transition: .2s ease-in;
+}
+i{
+        justify-content: space-between;
+         margin: 10px;
+        text-align: center;
+        background-color: rgba(128, 122, 126, 0.187);
+        border-radius: 20% solid;
+}
+.fa-plus{
+
+    background-color: rgba(222, 195, 214, 0);
+      border-radius: 50%;
+        color: black;
+}
+.fa-x{
+     background-color: rgba(210, 164, 197, 0);
+     border-radius: 50%;
+}
+.fa-plus:hover{
+    background-color: rgba(222, 195, 214, 0.884);
+    transition: .2s, ease-in;
+}
+.fa-x:hover{
+    background-color: rgba(222, 195, 214, 0.884);
+    transition: .2s, ease-in;
+}
+/* ticket*/
+.main-cont{
+    width: 15rem;
+    height: 43vh;
+   justify-content: top;
+   border: 5px, solid,rgb(216, 197, 197) ;
+}
+.ticket-id{
+    padding: 0;
+    margin: 0;
+    height: 8%; 
+     background-color: rgb(209, 196, 100);
+}
+.ticket-cont{
+    height: 100%; 
+    background-color: rgb(161, 173, 173);
+}
+.ticket-area{
+    height: 8%;
+     background-color: rgb(84, 223, 223);
+}
+.ticket-color{
+     border: 10px, solid,rgba(133, 110, 110, 0.984) ;
+}
+.ticket-lock{
+    position: relative;
+    display: flex;
+    justify-content: end;
+    margin-top: 135px;
+    margin-right: 0.1rem;
+}
+.modal-mode{
+    height: 50vh;
+    width: 45vw;
+    display: flex;
+    background-color: rgb(160, 109, 109);
+    position: absolute;
+    top: 25%;
+    left: 25%;
+}
+.priority-color{
+
+    height: 3rem;
+    width: 5rem;
+    } 
+    textarea{
+        color: black;
+    }
+    .sections-scheama{
+        background-color: grey;
+        height: 100%;
+        width: 75%;
+        resize: none;
+        border: none;
+        color: black;
+        font-size: 1rem;
+    }
+    .priority-colors{
+    background-color:  rgba(58, 58, 145, 0.55);
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    }
+    .active{
+        border-color: rgb(240, 236, 231);
+        border-radius: 5px solid salmon;
+        box-sizing: content-box;
+    }
