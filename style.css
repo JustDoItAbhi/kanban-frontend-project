@@ -11,7 +11,7 @@ body{
 }
 
 .toolbox-cont{
-    background-image: url('https://images.pexels.com/photos/311039/pexels-photo-311039.jpeg');
+    /* background-image: url('https://images.pexels.com/photos/311039/pexels-photo-311039.jpeg'); */
     background-size: cover;
     background-position: center;
     height: 100vh; /* or any height you want */
@@ -44,121 +44,134 @@ body{
     align-items: center;
     justify-content: space-between;
 }
-
-
-.fa-plus:hover{
-background-color: aliceblue;
-}
-.fa-x:hover{
-background-color: aliceblue;
-}
-
 .lightpink-color{
     margin: 10px;
-    background-color: rgb(161, 173, 173);
+    background-color: pink;
     height: 2rem;
-        width: 4rem;
-            border-radius: 20%;
+    width: 4rem;
+    border-radius: 20%;
 }
 .lightpink-color:hover{
-     background-color: rgba(58, 58, 145, 0.55);
-      transition: .2s ease-in;
+    background-color: rgba(58, 58, 145, 0.55);
+    transition: .2s ease-in;
 }
 .lightgreen-color{
-        margin: 10px;
-    background-color: rgb(223, 186, 144);
+    margin: 10px;
+    background-color: green;
     height: 2rem;
-        width: 4rem;
-        border-radius: 20%;
-         transition: .2s ease-in;
+    width: 4rem;
+    border-radius: 20%;
+    transition: .2s ease-in;
 }
 .lightgreen-color:hover{
      background-color: rgba(58, 58, 145, 0.55);
 }
 .lightblue-color{
-        margin: 10px;
-    background-color: rgb(94, 100, 100);
+    margin: 10px;
+    background-color: blue;
     height: 2rem;
-        width: 4rem;
-        border-radius: 20%;
-         transition: .2s ease-in;
+    width: 4rem;
+    border-radius: 20%;
+    transition: .2s ease-in;
 }
 .lightblue-color:hover{
      background-color: rgba(58, 58, 145, 0.55);
       transition: .2s ease-in;
 }
 .black-color{
-        margin: 10px;
-    background-color: rgb(121, 109, 118);
-       height: 2rem;
-        width: 4rem;
-        border-radius: 20%;
-         transition: .2s ease-in;
+    margin: 10px;
+    background-color: black;
+    height: 2rem;
+    width: 4rem;
+    border-radius: 20%;
+    transition: .2s ease-in;
 }
 .black-color:hover{
      background-color: rgba(58, 58, 145, 0.303);
      transition: .2s ease-in;
 }
 i{
-        justify-content: space-between;
-         margin: 10px;
-        text-align: center;
-        background-color: rgba(128, 122, 126, 0.187);
-        border-radius: 20% solid;
+    justify-content: space-between;
+    margin: 10px;
+    text-align: center;
+    background-color: rgba(128, 122, 126, 0.187);
+    border-radius: 20% solid;
 }
 .fa-plus{
 
     background-color: rgba(222, 195, 214, 0);
-      border-radius: 50%;
+      /* border-radius: 50%; */
         color: black;
 }
 .fa-x{
      background-color: rgba(210, 164, 197, 0);
-     border-radius: 50%;
+     /* border-radius: 50%; */
 }
 .fa-plus:hover{
-    background-color: rgba(222, 195, 214, 0.884);
+    background-color: rgba(189, 77, 156, 0.884);
     transition: .2s, ease-in;
 }
 .fa-x:hover{
-    background-color: rgba(222, 195, 214, 0.884);
+    background-color: rgba(210, 22, 153, 0.884);
     transition: .2s, ease-in;
 }
 /* ticket*/
 .main-cont{
-    width: 15rem;
-    height: 43vh;
-   justify-content: top;
-   border: 5px, solid,rgb(216, 197, 197) ;
+  width: 145px;
+    min-height: 14rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+     border: 3px solid rgb(32, 27, 28);
+}
+.ticket-id,
+.ticket-area {
+  background-color: beige;
+  padding: 0.2rem;
+  margin: 0.2rem 0;
+  border-radius: 3px;
 }
 .ticket-id{
-    padding: 0;
-    margin: 0;
-    height: 8%; 
-     background-color: rgb(209, 196, 100);
+    height: 1rem;
+    width: 100%; 
+     background-color: rgb(206, 206, 191);
+         height: 12rem;
+    border: 1px solid black;
 }
 .ticket-cont{
-    height: 100%; 
-    background-color: rgb(161, 173, 173);
+ width: 7rem;
+    height: 14rem;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.5rem;
 }
 .ticket-area{
-    height: 8%;
+    /* height: 12rem; */
+    border: 1px solid black;
+    width: 100%;
      background-color: rgb(84, 223, 223);
+white-space: nowrap;
 }
 .ticket-color{
-     border: 10px, solid,rgba(133, 110, 110, 0.984) ;
+     border: 1px solid black;
+    width: 100%;
+    background-color: pink;
+padding: 10px;
 }
 .ticket-lock{
-    position: relative;
-    display: flex;
-    justify-content: end;
-    margin-top: 135px;
-    margin-right: 0.1rem;
+    margin: 50px;
+    padding: 10px;
+
 }
+
+/* modal */
 .modal-mode{
     height: 50vh;
     width: 45vw;
-    display: flex;
+    display: none;
     background-color: rgb(160, 109, 109);
     position: absolute;
     top: 25%;
@@ -191,7 +204,10 @@ i{
     justify-content: space-around;
     }
     .active{
-        border-color: rgb(240, 236, 231);
-        border-radius: 5px solid salmon;
-        box-sizing: content-box;
+        border-color: aliceblue;
+    }
+    .active:hover{
+        box-shadow: 0 0 30px rgba(222, 180, 134, 0.594),
+         0 0 60px rgba(0, 255, 255, 0.9),
+   0 0 90px rgba(141, 181, 181, 0.9);
     }
